@@ -234,7 +234,7 @@ BugFlow/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Shravani270805/BugFlow.git
 cd BugFlow
 ```
 
